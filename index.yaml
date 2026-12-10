@@ -342,6 +342,31 @@ entries:
         - name: QLever (GitHub)
           url: https://github.com/ad-freiburg/qlever
         - name: QLever UI (GitHub)
+          url: https://github.com/qlever-dev/qlever-ui
+        - name: support
+          url: https://github.com/zazuko/helm-charts/issues
+    apiVersion: v2
+    appVersion: v0.11.0
+    created: "2026-12-10T22:00:45.672501855Z"
+    description: Very fast SPARQL Engine, which can handle very large knowledge graphs
+      like the complete Wikidata, offers context-sensitive autocompletion for SPARQL
+      queries, and allows combination with text search. It's faster than engines like
+      Blazegraph or Virtuoso, especially for queries involving large result sets.
+    digest: 06fb42a2af62bc79ff537512574dce1a588b24f4f1dd801b660341a6f2cc6b5a
+    home: https://github.com/ad-freiburg/qlever
+    icon: https://charts.zazuko.com/icons/logo-zazuko.svg
+    name: qlever
+    type: application
+    urls:
+    - https://github.com/zazuko/helm-charts/releases/download/qlever-0.7.4/qlever-0.7.4.tgz
+    version: 0.7.4
+  - annotations:
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/zazuko/helm-charts/tree/main/zazuko/qlever
+        - name: QLever (GitHub)
+          url: https://github.com/ad-freiburg/qlever
+        - name: QLever UI (GitHub)
           url: https://github.com/ad-freiburg/qlever-ui
         - name: support
           url: https://github.com/zazuko/helm-charts/issues
@@ -1713,4 +1738,4 @@ entries:
     urls:
     - https://github.com/zazuko/helm-charts/releases/download/trifid-0.1.0/trifid-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-08T14:53:39.113181583Z"
+generated: "2026-12-10T22:00:45.672946064Z"
