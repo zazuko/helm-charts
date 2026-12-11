@@ -1348,6 +1348,29 @@ entries:
         - name: support
           url: https://github.com/zazuko/helm-charts/issues
     apiVersion: v2
+    appVersion: v6.2.2
+    created: "2026-12-11T22:51:38.575395372Z"
+    description: Lightweight Linked Data Server and Proxy
+    digest: ba5394c8a14ff3abd359466bc502e33451fed7b01c78ec93c1161f61efc2d731
+    home: https://github.com/zazuko/trifid
+    icon: https://charts.zazuko.com/icons/logo-zazuko.svg
+    name: trifid
+    type: application
+    urls:
+    - https://github.com/zazuko/helm-charts/releases/download/trifid-0.2.4/trifid-0.2.4.tgz
+    version: 0.2.4
+  - annotations:
+      artifacthub.io/license: Apache-2.0
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/zazuko/helm-charts/tree/main/zazuko/trifid
+        - name: Zazuko
+          url: https://www.zazuko.com/
+        - name: Trifid
+          url: https://github.com/zazuko/trifid
+        - name: support
+          url: https://github.com/zazuko/helm-charts/issues
+    apiVersion: v2
     appVersion: v6.2.0
     created: "2026-12-08T14:53:39.112854993Z"
     description: Lightweight Linked Data Server and Proxy
@@ -1738,4 +1761,4 @@ entries:
     urls:
     - https://github.com/zazuko/helm-charts/releases/download/trifid-0.1.0/trifid-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-10T22:00:45.672946064Z"
+generated: "2026-12-11T22:51:38.575522513Z"
