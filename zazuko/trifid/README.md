@@ -67,4 +67,3 @@ helm install trifid zazuko/trifid
 | tolerations | list | `[]` | tolerations to use |
 | volumeMounts | list | `[]` | volume mounts to use |
 | volumes | list | `[]` | volumes to mount on the output Deployment definition |
-

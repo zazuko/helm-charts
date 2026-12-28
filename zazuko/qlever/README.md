@@ -106,4 +106,3 @@ helm install qlever zazuko/qlever
 | ui.tolerations | list | `[]` | tolerations to use |
 | ui.volumeMounts | list | `[]` | volume mounts to use |
 | ui.volumes | list | `[]` | volumes to mount on the output Deployment definition |
-

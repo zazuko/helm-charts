@@ -72,4 +72,3 @@ helm install fuseki zazuko/fuseki
 | updateStrategy.type | string | `"RollingUpdate"` | type is the type of update strategy to use |
 | volumeMounts | list | `[]` | volume mounts to use |
 | volumes | list | `[]` | volumes to mount on the output Deployment definition |
-
