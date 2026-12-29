@@ -83,6 +83,30 @@ entries:
         - name: support
           url: https://github.com/zazuko/helm-charts/issues
     apiVersion: v2
+    appVersion: v5.4.0
+    created: "2026-12-29T09:18:25.943808586Z"
+    description: Fuseki with GeoSPARQL support
+    digest: c8762520f100f91a1dab6952864ddce6cb50de9c62bfe3ca90a0a3471514de4c
+    home: https://github.com/zazuko/fuseki-geosparql
+    icon: https://charts.zazuko.com/icons/logo-apache-jena.svg
+    name: fuseki
+    type: application
+    urls:
+    - https://github.com/zazuko/helm-charts/releases/download/fuseki-0.2.5/fuseki-0.2.5.tgz
+    version: 0.2.5
+  - annotations:
+      artifacthub.io/links: |
+        - name: Chart Source
+          url: https://github.com/zazuko/helm-charts/tree/main/zazuko/fuseki
+        - name: Apache Jena Fuseki
+          url: https://jena.apache.org/documentation/fuseki2/
+        - name: GitHub Repository
+          url: https://github.com/zazuko/fuseki-geosparql
+        - name: Zazuko
+          url: https://www.zazuko.com/
+        - name: support
+          url: https://github.com/zazuko/helm-charts/issues
+    apiVersion: v2
     appVersion: v5.3.0
     created: "2026-11-25T10:04:42.248363824Z"
     description: Fuseki with GeoSPARQL support
@@ -1761,4 +1785,4 @@ entries:
     urls:
     - https://github.com/zazuko/helm-charts/releases/download/trifid-0.1.0/trifid-0.1.0.tgz
     version: 0.1.0
-generated: "2026-12-11T22:51:38.575522513Z"
+generated: "2026-12-29T09:18:26.284976253Z"
